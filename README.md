@@ -94,3 +94,4 @@ streamlit run app.py
 ## Project Team
 
 **Algorithm Architects**
+Made by Faseeh khan
